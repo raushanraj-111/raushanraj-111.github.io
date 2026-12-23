@@ -269,8 +269,8 @@
                 <circle cx="34" cy="13" r="2.5" class="wf-dot" />
                 <text x="266" y="16" text-anchor="end" class="wf-mono">urja-drishti</text>
 
-                <text x="18" y="48" class="wf-label">DAILY LOAD (kWh)</text>
-                <text x="18" y="66" class="wf-kpi">14.8</text>
+                <text x="18" y="48" class="wf-label">ACTUAL vs EXPECTED</text>
+                <text x="18" y="66" class="wf-kpi">MTR-012</text>
                 <rect x="196" y="41" width="66" height="18" rx="2" class="wf-pill" />
                 <text x="229" y="53" text-anchor="middle" class="wf-mono-accent">MONITORING</text>
 
@@ -279,14 +279,21 @@
                 <line x1="18" y1="136" x2="262" y2="136" class="wf-grid" />
 
                 <polyline
-                  points="18,128 48,121 78,126 108,104 138,112 168,94 198,108 228,89 262,96"
+                  points="18,125 58,121 98,124 138,120 178,123 218,119 262,121"
+                  fill="none"
+                  stroke="var(--border-strong)"
+                  stroke-width="1.2"
+                  stroke-dasharray="3 3"
+                />
+                <polyline
+                  points="18,124 48,120 78,126 108,118 138,122 168,90 198,121 228,117 262,122"
                   fill="none"
                   class="wf-stroke-accent"
                   stroke-width="1.8"
                   stroke-linecap="round"
                   stroke-linejoin="round"
                 />
-                <circle cx="228" cy="89" r="3" class="wf-node" />
+                <circle cx="168" cy="90" r="3.5" class="wf-node" />
 
                 <line x1="18" y1="150" x2="88" y2="150" class="wf-bar" />
                 <line x1="106" y1="150" x2="176" y2="150" class="wf-bar" />
@@ -304,17 +311,20 @@
               </div>
               <h3 class="project-title">Urja Drishti</h3>
               <p class="project-summary">
-                Smart electricity monitoring dashboard designed to track consumption patterns,
-                visualize usage trends, and explore basic anomaly and usage forecasting concepts.
+                Smart meter monitoring and anomaly detection web app focused on flagging abnormal
+                electricity usage across six fault types&mdash;spike, zero read, negative reading,
+                stuck reading, communication loss, and tamper&mdash;using a hybrid rule-based and
+                Isolation Forest approach with per-meter actual-vs-expected charts and filterable
+                flagged readings.
               </p>
               <dl class="project-details">
                 <div>
-                  <dt>Planned stack</dt>
-                  <dd>JavaScript &middot; HTML &middot; CSS &middot; Machine Learning</dd>
+                  <dt>Stack</dt>
+                  <dd>HTML &middot; CSS &middot; JavaScript &middot; Python &middot; Pandas &middot; Scikit-learn &middot; SQL</dd>
                 </div>
                 <div>
-                  <dt>Status</dt>
-                  <dd>Architecture &amp; frontend dashboard in progress</dd>
+                  <dt>Current Progress</dt>
+                  <dd>Frontend pages &amp; UI built; backend &amp; ML integration in progress</dd>
                 </div>
               </dl>
             </div>
